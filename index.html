@@ -1,1 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV - Richard Harvy Davala</title>
+<style>
+  :root { --bg:#0f1720; --kartu:#18222e; --teks:#e6edf3; --redup:#94a3b4; --aksen:#38d9a9; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--teks); font-family:system-ui,"Segoe UI",Arial,sans-serif; line-height:1.6; padding:24px 16px; }
+  main { max-width:760px; margin:auto; }
+  header { text-align:center; margin-bottom:24px; }
+  .foto { width:160px; height:160px; border-radius:50%; border:4px solid var(--aksen); margin:0 auto 14px; overflow:hidden; display:flex; align-items:center; justify-content:center; font-size:48px; font-weight:700; position:relative; }
+  .foto img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  h1 { font-size:1.8rem; }
+  header p { color:var(--redup); }
+  section { background:var(--kartu); border-radius:12px; padding:20px; margin-bottom:16px; }
+  h2 { color:var(--aksen); font-size:1.1rem; margin-bottom:10px; }
+  dl { display:grid; grid-template-columns:max-content 1fr; gap:4px 16px; }
+  dt { color:var(--redup); }
+  dd { overflow-wrap:anywhere; }
+  a { color:var(--aksen); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  ul.tag { list-style:none; display:flex; flex-wrap:wrap; gap:8px; }
+  ul.tag li { border:1px solid var(--aksen); border-radius:20px; padding:4px 14px; }
+  footer { text-align:center; color:var(--redup); font-size:.85rem; }
+  @media (max-width:480px) { dl { grid-template-columns:1fr; } dd { margin-bottom:6px; } }
+  @media print {
+    :root { --bg:#fff; --kartu:#fff; --teks:#000; --redup:#444; --aksen:#0b6e52; }
+    section { padding:8px 0; margin:0; break-inside:avoid; }
+  }
 
+  /* Tema alam gunung */
+  :root { --bg:#1d3a3a; --kartu:rgba(255,255,255,.07); --teks:#f4efe6; --redup:#b8c9c0; --aksen:#f2b880; }
+  body { padding:0 0 32px; }
+  main { padding:0 16px; position:relative; }
+  .alam { position:relative; height:340px; overflow:hidden; background:linear-gradient(#2b3a67 0%,#8e6c88 45%,#f2a97e 75%,#f7d9a8 100%); }
+  .alam svg { position:absolute; bottom:0; left:0; width:100%; height:100%; }
+  .matahari { position:absolute; left:calc(50% - 45px); top:90px; width:90px; height:90px; border-radius:50%; background:#ffe6b3; box-shadow:0 0 60px 20px rgba(255,214,150,.55); animation:terbit 6s ease-out both; }
+  .awan { position:absolute; width:110px; height:24px; border-radius:30px; background:rgba(255,255,255,.45); animation:lewat 45s linear infinite; }
+  .awan::before { content:""; position:absolute; left:25px; top:-16px; width:48px; height:38px; border-radius:50%; background:inherit; }
+  .a1 { top:50px; animation-delay:-10s; }
+  .a2 { top:120px; animation-duration:65s; animation-delay:-45s; transform:scale(.7); }
+  .burung { position:absolute; top:75px; left:0; color:#2b2d42; font-size:20px; letter-spacing:10px; animation:terbang 22s linear infinite; }
+  .kabut { position:absolute; bottom:20px; left:-25%; width:150%; height:60px; background:radial-gradient(ellipse,rgba(255,255,255,.35),transparent 70%); animation:kabut 12s ease-in-out infinite alternate; }
+  header { margin-top:-80px; }
+  .foto { background:#2f5d50; }
+  section { border:1px solid rgba(255,255,255,.12); animation:muncul .8s ease both; }
+  section:nth-of-type(2) { animation-delay:.15s; }
+  section:nth-of-type(3) { animation-delay:.3s; }
+  section:nth-of-type(n+4) { animation-delay:.45s; }
+  h2 { font-family:Georgia,serif; }
+  h1 { font-family:Georgia,serif; letter-spacing:.5px; }
+  @keyframes terbit { from { transform:translateY(130px); opacity:.4; } }
+  @keyframes lewat { from { left:-150px; } to { left:110%; } }
+  @keyframes terbang { from { transform:translate(-80px,0); } 50% { transform:translate(50vw,-25px); } to { transform:translate(105vw,5px); } }
+  @keyframes kabut { to { transform:translateX(12%); } }
+  @keyframes muncul { from { opacity:0; transform:translateY(20px); } }
+  @media (prefers-reduced-motion:reduce) { * { animation:none !important; } }
+  @media print { :root { --bg:#fff; --kartu:#fff; --teks:#000; --redup:#444; --aksen:#0b6e52; } .foto { color:#fff; } .alam { display:none; } header { margin-top:0; } section { animation:none; border:0; } }
+</style>
+</head>
+<body>
+<div class="alam" aria-hidden="true">
+  <div class="matahari"></div>
+  <div class="awan a1"></div><div class="awan a2"></div>
+  <div class="burung">&#711;&#711;&#711;</div>
+  <svg viewBox="0 0 1200 340" preserveAspectRatio="none">
+    <path fill="#8a7597" d="M0 260 L180 150 L300 220 L470 110 L650 240 L820 140 L990 225 L1100 170 L1200 220 V340 H0Z"/>
+    <path fill="#4f6272" d="M0 270 L130 210 L290 290 L520 170 L700 280 L930 190 L1200 300 V340 H0Z"/>
+    <path fill="#2f5d50" d="M0 290 Q200 230 420 300 T820 290 T1200 270 V340 H0Z"/>
+    <path fill="#1d3a3a" d="M0 320 Q250 285 520 322 T1200 310 V340 H0Z"/>
+  </svg>
+  <div class="kabut"></div>
+</div>
+<main>
+  <header>
+    <div class="foto">RH
+      <img src="profil.jpg" alt="Foto Richard" onerror="this.remove()">
+    </div>
+    <h1>Richard Harvy Davala</h1>
+    <p>Siswa Kelas XI Teknik Komputer dan Jaringan (TKJ)</p>
+  </header>
+
+  <section>
+    <h2>Tentang Saya</h2>
+    <p>Halo, saya Richard, siswa kelas XI jurusan Teknik Komputer dan Jaringan di SMK Bina Mandiri Multimedia. Saya memiliki keterampilan crimping, MikroTik, HTML, dan Linux.</p>
+  </section>
+
+  <section>
+    <h2>Data Diri</h2>
+    <dl>
+      <dt>Nama panggilan</dt><dd>Richard</dd>
+      <dt>Tempat, tgl lahir</dt><dd>Jakarta, 5 Juli 2009</dd>
+      <dt>Domisili</dt><dd>Klapanunggal</dd>
+      <dt>Email</dt><dd><a href="mailto:richardharvyy@gmail.com">richardharvyy@gmail.com</a></dd>
+      <dt>No. HP/WA</dt><dd><a href="https://wa.me/6285221987533">0852-2198-7533</a></dd>
+      <dt>Instagram</dt><dd><a href="https://www.instagram.com/richardharvy_/">@richardharvy_</a></dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Pendidikan</h2>
+    <p><strong>SMK Bina Mandiri Multimedia</strong><br>Teknik Komputer dan Jaringan, 2025 - 2027</p>
+  </section>
+
+  <section>
+    <h2>Keahlian</h2>
+    <ul class="tag"><li>Crimping</li><li>MikroTik</li><li>HTML</li><li>Linux</li></ul>
+  </section>
+
+  <section>
+    <h2>Proyek</h2>
+    <p><strong>Jemuran Otomatis Berbasis Sensor</strong></p>
+  </section>
+
+  <section>
+    <h2>Hobi</h2>
+    <ul class="tag"><li>Naik gunung</li><li>Nonton konser</li><li>Lari</li><li>Renang</li></ul>
+  </section>
+
+  <footer>&copy; 2026 Richard Harvy Davala</footer>
+</main>
+</body>
+</html>
